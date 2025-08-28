@@ -10,7 +10,7 @@
 * [SK Rockaden](https://member.schack.se/ShowClubRatingServlet?clubid=38464)
 * [Seniorschack Stockholm](https://member.schack.se/ShowClubRatingServlet?clubid=40628)
 * [Solna SS](https://member.schack.se/ShowClubRatingServlet?clubid=38468)
-* [Stockholms SS](https://member.schack.se/ShowClubRatingServlet?clubid=38472)
+* [Stockholms SS](https://member.schack.se/ShowClubRatingServlet?clubid=38472)  
 * [SS Delectus](https://member.schack.se/ShowClubRatingServlet?clubid=38470)
 * [SS 4 Springare](https://member.schack.se/ShowClubRatingServlet?clubid=38469)
 * [Södertälje SS](https://member.schack.se/ShowClubRatingServlet?clubid=38476)
